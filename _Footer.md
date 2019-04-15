@@ -1,1 +1,1 @@
-Algoritmos y Estructuras de Datos II - CE2103 - Proyecto II (Gladiators GBP).
+Gladiators GBP, Proyecto II - CE2103 - Algoritmos y Estructuras de Datos II.
