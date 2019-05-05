@@ -38,14 +38,22 @@
 ## 3. Plan de interaciones en forma de desarrollo incremental.
 ## 4. Descomposición de cada historia de usuario en tareas.
 
-Aplicación de Algoritmos Genéticos.
+Aplicación de Algoritmos Genéticos. 
+
 Manejo de Zona de Intimidación.
+
 Envío de Población a través de la Zona de Intimidación.
+
 Algoritmo de Ranking de gladiadores.
+
 Recorrido de Zona de Intimidación: aStar, Backtracking.
-Manejo de Torres,
+
+Manejo de Torres.
+
 Manejo de Gladiadores.
+
 Estadísticas generales de Gladiadores.
+
 Avance Genético de Gladiadores.
 
 ## 5. Asignación de tareas a cada miembro del equipo.
