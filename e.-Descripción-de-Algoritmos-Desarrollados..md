@@ -1,5 +1,8 @@
 # Genetic Algorithm
-     Este se encarga de crear nuevas generaciones de gladiadores a partir de las características de los mejores gladiadores de la oleada anterior, de modo que es algoritmo genético se encarga de que las oleadas de gladiadores estén en una constante mejora, basando la misma en los mejores representantes de oleadas anteriores. Mediante la utilización de estos algoritmos se pretende que los gladiadores mediante esta mejora tengan más probabilidades de llegar al punto final sin que las torres se los impida.
+     Este se encarga de crear nuevas generaciones de gladiadores a partir de las características de los mejores
+gladiadores de la oleada anterior, de modo que es algoritmo genético se encarga de que las oleadas de gladiadores estén en
+una constante mejora, basando la misma en los mejores representantes de oleadas anteriores. Mediante la utilización de
+estos algoritmos se pretende que los gladiadores mediante esta mejora tengan más probabilidades de llegar al punto final sin que las torres se los impida.
  
 # aStar
      Este algoritmo de búsqueda de caminos se encarga de encontrar, mediante un muy eficiente proceso, la ruta más corta hacia el punto final u objetivo planteado, este, obviamente, evade todo tipo de obstáculo. El objetivo de este es que se llegue más rápido al punto, dando menos margen a las torres para hacer daño a los gladiadores. Este funciona expandiendo sus posibilidades hacia el punto final, omitiendo choques, ya que al evaluar continuamente todas las casillas adyacentes a él, siempre podrá encontrar la ruta mas corta hacia el final, ya que descarta choques, o movimientos de más en el recorrido.
