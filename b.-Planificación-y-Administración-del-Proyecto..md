@@ -7,7 +7,7 @@
 | 1.1.1 | Como usuario, deseo un juego de escritorio ambientado en la antigua Roma. |
 | 1.1.2 | Como usuario, deseo que el juego sea una aplicación cliente/servidor. |
 
-### 1.2 Servidor (Rest API)
+### 1.2 Servidor
 
 | Historia de Usuario | Descripción |
 | --- | --- |
@@ -25,7 +25,7 @@
 | 1.3.3 | Como usuario, deseo que se aplique un algoritmo de "ranking" de los individuos con mejor desempeño, los gladiadores que llegaron más lejor y las torres que eliminaron más gladiadores. |
 | 1.3.4 | Como usuario, deseo que los gladiadores de las poblaciones al recorrer la zona de intimidación utilice algoritmos de PathFinding, en específico aStar y Backtracking. |
 | 1.3.5 | Como usuario, deseo poder colocar torres para que eliminen gladiadores sin impedir el paso de los mismos.|
-| 1.3.6 | Como usuario, deseo que lass torres tiren flechas para derrocar los gladiadores. |
+| 1.3.6 | Como usuario, deseo que las torres tiren flechas para derrocar los gladiadores. |
 | 1.3.7 | Como usuario, deseo que existan diferentes tipos de flechas: flechas sencillas, flechas con fuegos, flechas con explosivos. |
 | 1.3.8 | Como usuario, deseo que los gladiadores tengan atributos como: id, edad, resistencia, condición física, probabilidad de supervivencia en la siguiente generación, entre otras... |
 | 1.3.9 | Como usuario, deseo que en el juego se muestren estadísticas generales de atributos de cada uno de los gladiadores seleccionados, tiempo en que tardó cada gladiador para encontrar la ruta hacia la entrada al coliseo, y gráfico que permita describir el avance genético através de las generaciones. |
@@ -37,23 +37,30 @@
 ## 3. Plan de interaciones en forma de desarrollo incremental.
 ## 4. Descomposición de cada historia de usuario en tareas.
 
-Aplicación de Algoritmos Genéticos. 
-
-Manejo de Zona de Intimidación.
-
-Envío de Población a través de la Zona de Intimidación.
-
-Algoritmo de Ranking de gladiadores.
-
-Recorrido de Zona de Intimidación: aStar, Backtracking.
-
-Manejo de Torres.
-
-Manejo de Gladiadores.
-
-Estadísticas generales de Gladiadores.
-
-Avance Genético de Gladiadores.
+| Historia de Usuario | No. | Tarea |
+| --- | --- | --- |
+| 1.1.1 | 1 | Creación de Interfaz e íconos enfocados en Gladiadores y Roma |
+| 1.1.2 | 1 | Configuración Rest API en Servidor (JAVA)|
+| 1.1.2 | 2 | Configuración Rest API en Cliente (C++)|
+| --- | --- | --- |
+| 1.2.1 | 1 | Creación de Objetos tipo Gladiador |
+| 1.2.1 | 2 | Creación de Objetos tipo Torre |
+| 1.2.2 | 1 | Aplicación de Algoritmos Genéticos a Gladiadores |
+| 1.2.3 | 1 | Manejo de Estadísticas y Comportamiento de la Poblacion en cada iteración |
+| 1.2.4 |  |  |
+| --- | --- | --- |
+| 1.3.1 | 1 | Creación de Zona de Intimidación |
+| 1.3.2 | 1 | Manejo de Zona de Intimidación, corrida de gladiadores |
+| 1.3.3 | 1 | Creación de Algoritmo de Ranking para Gladiadores y Torres con mejor desempeño |
+| 1.3.4 | 1 | Recorrido de Zona de Intimidación : aStar |
+| 1.3.4 | 2 | Recorrido de Zona de Intimidación : backtracking |
+| 1.3.5 | 1 | Colocación de Torres en Zona de Intimidación |
+| 1.3.6 | 1 | Manejo de Disparos por las Torres |
+| 1.3.6 | 2 | Manejo y Aplicación de Daño ocacionado por las flechas |
+| 1.3.7 | 1 | Selección de flechas, sencillas, fuegos, con explosivos |
+| 1.3.8 | 1 | Aleatoridad en atributos de poblaciones iniciales |
+| 1.3.9 | 1 | Despliegue de estadísticas generales de atributos de gladiadores |
+| 1.3.9 | 2 | Despliegue de avance genético através de las generaciones |
 
 ## 5. Asignación de tareas a cada miembro del equipo.
 Para más información acerca de Asignación de tareas a cada miembro del equipo, diríjase a: [Asignación de Tareas](https://github.com/ce-itcr/Gladiators-GBP/projects/1)
