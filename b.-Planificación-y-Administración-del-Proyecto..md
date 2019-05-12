@@ -37,7 +37,7 @@
 ## 3. Plan de interaciones en forma de desarrollo incremental.
 ## 4. Descomposición de cada historia de usuario en tareas.
 
-| Historia de Usuario | No. | Tarea |
+| Historia de Usuario | No. | Tarea Asociada |
 | --- | --- | --- |
 | 1.1.1 | 1 | Creación de Interfaz e íconos enfocados en Gladiadores y Roma |
 | 1.1.2 | 1 | Configuración Rest API en Servidor (JAVA)|
