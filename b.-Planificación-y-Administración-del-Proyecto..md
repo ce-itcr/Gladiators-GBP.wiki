@@ -59,6 +59,9 @@
 | 1.3.9 | Como usuario, deseo que en el juego se muestren estadísticas generales de atributos de cada uno de los gladiadores seleccionados, tiempo en que tardó cada gladiador para encontrar la ruta hacia la entrada al coliseo, y gráfico que permita describir el avance genético através de las generaciones. |
 
 ## 3. Plan de interaciones en forma de desarrollo incremental.
+
+![Plan de Iteraciones](https://res.cloudinary.com/dek4evg4t/image/upload/v1557895597/gladiators-gbp/plan_iteraciones.png)
+
 ## 4. Descomposición de cada historia de usuario en tareas.
 
 | Historia de Usuario | No. | Tarea Asociada |
