@@ -32,8 +32,32 @@
 
 ## 2. Distribución de historias de usuario por criticalidad.
 ### a. Alta:
+| Historia de Usuario | Descripción |
+| --- | --- |
+| 1.1.2 | Como usuario, deseo que el juego sea una aplicación cliente/servidor. |
+| 1.2.1 | Como usuario, deseo que se genere una población inicial de gladiadores y torres con atributos aleatorios. |
+| 1.2.2 | Como usuario, deseo que se aplique una función de fitness a los gladiadores con el fin de tomar los mejores y cruzarlos con dos gladiadores aleatorios(mutaciones). |
+| 1.2.3 | Como usuario, deseo que que maneje el comportamiento de la población en la iteración actual. |
+| 1.3.2 | Como usuario, deseo que se envíe toda la población através de la zona de intimidación. |
+| 1.3.4 | Como usuario, deseo que los gladiadores de las poblaciones al recorrer la zona de intimidación utilice algoritmos de PathFinding, en específico aStar y Backtracking. |
+| 1.3.8 | Como usuario, deseo que los gladiadores tengan atributos como: id, edad, resistencia, condición física, probabilidad de supervivencia en la siguiente generación, entre otras... |
+
 ### b. Media:
+| Historia de Usuario | Descripción |
+| --- | --- |
+| 1.3.1 | Como usuario, deseo que se cree una zona de intimidación donde la entrada es la esquina superior izquierda y la salida la esquina inferior derecha, que la misma sea una cuadrícula.|
+| 1.3.3 | Como usuario, deseo que se aplique un algoritmo de "ranking" de los individuos con mejor desempeño, los gladiadores que llegaron más lejor y las torres que eliminaron más gladiadores. |
+| 1.3.5 | Como usuario, deseo poder colocar torres para que eliminen gladiadores sin impedir el paso de los mismos.|
+| 1.3.6 | Como usuario, deseo que las torres tiren flechas para derrocar los gladiadores. |
+
+
 ### c. Baja:
+| Historia de Usuario | Descripción |
+| --- | --- |
+| 1.1.1 | Como usuario, deseo un juego de escritorio ambientado en la antigua Roma. |
+| 1.3.7 | Como usuario, deseo que existan diferentes tipos de flechas: flechas sencillas, flechas con fuegos, flechas con explosivos. |
+| 1.3.9 | Como usuario, deseo que en el juego se muestren estadísticas generales de atributos de cada uno de los gladiadores seleccionados, tiempo en que tardó cada gladiador para encontrar la ruta hacia la entrada al coliseo, y gráfico que permita describir el avance genético através de las generaciones. |
+
 ## 3. Plan de interaciones en forma de desarrollo incremental.
 ## 4. Descomposición de cada historia de usuario en tareas.
 
