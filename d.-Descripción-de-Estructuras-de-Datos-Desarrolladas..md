@@ -13,8 +13,7 @@ Estructuras de Datos Desarrolladas.
 <a href = ""><img src="https://res.cloudinary.com/dek4evg4t/image/upload/v1537556113/Dots/f07f4-howhashmapworksinternallyinjava.png" width="400"/>
 </p>
 
-**Descripción:** El HashMap es uno de los objetos mas utilizados en java, implementa la interficie Map y no es mas que un conjunto de key-value. En esto objeto puedes guardar cualquier tipo de objeto, asignándole una key, para, mas tarde, poder recuperar ese objeto mediante la key. EL HashMap tiene un constructor sin parámetros new HashMap() y otros constructores con parámetro que, para un uso "normal", no los necesitas. Tiene infinidad de usos, pero suele utilizarse para "agrupar" diferente información en un único objeto
-
+**Descripción:** El HashMap es uno de los objetos mas utilizados, implementa la interficie Map y no es mas que un conjunto de key-value. En esto objeto puedes guardar cualquier tipo de objeto, asignándole una key a un value, para, mas tarde, poder recuperar ese objeto mediante la key. Al HashMap se le tienen que poner los tipos que va recibir para las key y el tipo que va devolver para el value cuando se crea. Tiene infinidad de usos, pero suele utilizarse para "agrupar" diferente información en un único objeto.
 
 
 <p align="center">
