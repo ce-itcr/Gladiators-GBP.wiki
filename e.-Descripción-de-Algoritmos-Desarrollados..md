@@ -5,7 +5,7 @@ gladiadores de la oleada anterior, de modo que es algoritmo genético se encarga
  
 # aStar
      
-Este algoritmo de búsqueda de caminos se encarga de encontrar, mediante un muy eficiente proceso, la ruta más corta hacia el punto final u objetivo planteado, este, obviamente, evade todo tipo de obstáculo. El objetivo de este es que se llegue más rápido al punto, dando menos margen a las torres para hacer daño a los gladiadores. Este funciona expandiendo sus posibilidades hacia el punto final, omitiendo choques, ya que al evaluar continuamente todas las casillas adyacentes a él, siempre podrá encontrar la ruta mas corta hacia el final, ya que descarta choques, o movimientos de más en el recorrido.
+Este algoritmo de búsqueda de caminos, el cual se encarga de encontrar, mediante un muy eficiente proceso (El cual consiste en expandir su rango de búsqueda al rededor del mapa, tomando en cuenta el peso de cada casilla recorrida), la ruta más corta (de menos peso) hacia el punto final u objetivo planteado, este, obviamente, evade todo tipo de obstáculos. El objetivo de este es que se llegue más rápido al punto, dando menos margen a las torres para hacer daño a los gladiadores. Este funciona expandiendo sus posibilidades hacia el punto final, omitiendo choques, ya que al evaluar continuamente todas las casillas adyacentes a él, siempre podrá encontrar la ruta mas corta hacia el final, ya que descarta choques, o movimientos de más en el recorrido.
 
 # Backtracking
      
