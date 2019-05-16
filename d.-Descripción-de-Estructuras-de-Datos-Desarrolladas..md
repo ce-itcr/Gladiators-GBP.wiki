@@ -1,4 +1,3 @@
-Estructuras de Datos Desarrolladas.
 ## Lista Enlazada
 <p align="center">
 <a href = ""><img src="https://res.cloudinary.com/dek4evg4t/image/upload/v1537556113/Dots/sl1-simple-list.png" width="400"/>
